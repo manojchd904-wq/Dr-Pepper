@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-drp-red: #8C001A;
+  --color-drp-dark: #050505;
+  --color-drp-gray: #1a1a1a;
+  --color-drp-neon: #ff1e38;
+  --color-drp-silver: #e2e8f0;
+  --font-display: 'Oswald', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-drp-dark);
+  color: #ffffff;
+  overflow-x: hidden;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+
+/* Custom Utilities for Glassmorphism & Effects */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 30, 56, 0.5);
+}
+
+.box-glow {
+  box-shadow: 0 0 30px rgba(255, 30, 56, 0.2);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-drp-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-drp-red);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-drp-neon);
+}
